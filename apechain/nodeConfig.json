@@ -38,6 +38,11 @@
     },
     "node": {
       "feed": {
+        "input": {
+          "verify": {
+            "allowed-addresses": ["0xe9bF3b7063F8Dbc226A6E1c1014Ec909f74Ed854"]
+          }
+        },
         "output": {
           "enable": false,
           "port": 9642
@@ -58,7 +63,6 @@
         "update-interval": "3s"
       },
       "batch-poster": {
-        "max-size": 90000,
         "enable": false
       },
       "staker": {
@@ -68,10 +72,9 @@
       "dangerous": {
         "no-sequencer-coordinator": false
       },
-      "data-availability": {
+      "da": {
+       "anytrust": {
         "enable": true,
-        "sequencer-inbox-address": "0xE6a92Ae29E24C343eE66A2B3D3ECB783d65E4a3C",
-        "parent-chain-node-url": "http://l1-proxy:8080",
         "rest-aggregator": {
           "enable": true,
           "urls": "http://das-server:9877"
@@ -79,6 +82,7 @@
         "rpc-aggregator": {
           "enable": false
         }
+       }
       }
     },
     "execution": {

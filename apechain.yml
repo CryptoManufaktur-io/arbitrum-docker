@@ -27,7 +27,7 @@ services:
       - ${PARENT_RPC}
       - --execution.forwarding-target=https://apechain.calderachain.xyz/http
       - --node.feed.input.url=wss://apechain.calderachain.xyz/feed
-      - --node.data-availability.rest-aggregator.urls="https://apechain.calderachain.xyz/rest-aggregator"
+      - --node.da.anytrust.rest-aggregator.urls="https://apechain.calderachain.xyz/rest-aggregator"
       - --http.addr
       - 0.0.0.0
       - --http.port
